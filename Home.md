@@ -38,6 +38,4 @@
  | Req. 31 | The distribution of a Packaged Web Publication should not affect its iterations. | xxx | qqq | 
  | Req. 32 | The distribution of Packaged Web Publications should respect the existing processes and expectations of professional publishing channels as well as ad-hoc methods of distribution (eg. email). | xxx | qqq | 
  | Req. 33 | There should be a way to indicate whether one or more Packaged Web Publication components contain (embedded) descriptive metadata. | xxx | qqq | 
-
-
 | Req. 34 | There should be a way to discover that one or more new components have been added to or deleted from a Web Publication. | ? | no |
