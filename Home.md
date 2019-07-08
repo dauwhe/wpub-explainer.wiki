@@ -15,9 +15,9 @@
  | Req. 8 | There should be a means to indicate the author’s preferred navigation structure among the resources of a Web Publication, and User Agents should provide an accessible way of navigating the same. | providing navigation is a responsibility of the content | yes | 
  | Req. 9 | A user agent should be able to reveal the navigable structure of a Web Publication as a table of contents that is accessible to users, including those with disabilities. | providing navigation is a responsibility of the content | yes | 
  | Req. 10 | For content that requires a player interface for time-based media, the Web Publication should provide the User Agent a way to navigate to a specific position in the content. | fragment ID | qqq | 
- | Req. 11 | Authors of a Web Publication should be able to provide the user agent with information to access random parts of the publication. | xxx | qqq | 
- | Req. 12 | If there is a physical book version of the Web Publication, the user must have the ability to quickly browse to a corresponding pointer as identified in the physical book. | xxx | yes | 
- | Req. 13 | A Web Publication should encompass publications such as audiobooks, graphic books, mixed media, and interactive media. | ? | ? | 
+ | Req. 11 | Authors of a Web Publication should be able to provide the user agent with information to access random parts of the publication. | yes, the content can provide any navigational structure it wants | you can have unlimited nav structures in EPUB, but the UA will not display them all outside of the HTML | 
+ | Req. 12 | If there is a physical book version of the Web Publication, the user must have the ability to quickly browse to a corresponding pointer as identified in the physical book. | content can provide | yes | 
+ | Req. 13 | A Web Publication should encompass publications such as audiobooks, graphic books, mixed media, and interactive media. | yes | no | 
  | Req. 14 | A Web Publication needs to support synchronization between text and time-based media. | xxx | yes | 
  | Req. 15 | Web Publications should be able to include data as resources, just as it does with text, images, etc. | yes | yes | 
  | Req. 16 | A Web Publication should be able to express the access control and write protections of the publication. | no | no | 
