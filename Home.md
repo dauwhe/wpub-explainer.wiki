@@ -6,7 +6,7 @@
  |  Req. #  |  Requirement  |  Web  |  EPUB  | 
  |  ---  |  ---  |  ---  |  ---  | 
  | Req. 1 | Web Publications should be able to make use of all features offered by the Open Web Platform (OWP). | yes | no | 
- | Req. 2 | A Web Publication should conform to the requirements of all horizontal dependencies: accessibility, internationalization, device independence, security, and privacy. | yes | n/a | 
+ | Req. 2 | A Web Publication should conform to the requirements of all horizontal dependencies: accessibility, internationalization, device independence, security, and privacy. | yes | ? | 
  | Req. 3 | User agents may provide a method for escalating trust for a specific publication. | yes | no 
  | Req. 4 | A Web Publication, as a collection of resources, must be identified by either a single URL or a unique handle that can resolve to a single URL. | yes | no | 
  | Req. 5 | All constituent resources, and their contents, should be identified by either a URL or a unique handle that can resolve to a URL. | yes | ? | 
@@ -31,13 +31,13 @@
  | Req. 24 | User agents should provide the option for the user to save their progression in the publication and return the user to the last location they saved the next time they open the publication. | xxx | qqq | 
  | Req. 25 | The user must be able to leave the Web Publication and return to it at the last position they left from. The User Agent must retain the reading position, based on the last known position of the reader in the web publication. The position should be based on the reader's position in the file, within the reading order. | xxx | qqq | 
  | Req. 26 | It should be possible to see the Web Publication in a “paginated” view. When a user agent renders a Web Publication in a paginated layout, it must lay out each document in the default reading order sequentially, with the last page of a resource being followed by the first page of the subsequent one. | xxx | qqq | 
- | Req. 27 | A Web Publication should also be available offline. | xxx | qqq | 
- | Req. 28 | A user agent needs to know the information required to allow the user to access content offline or actively streaming, based on the size and nature of the content, and conditions imposed by the user. | xxx | qqq | 
- | Req. 29 | The user must have the possibility to personalize his or her reading experience. This may include, for example, controlling such features as font size, choice of fonts, background and foreground color, tone of audio, etc. | xxx | qqq | 
- | Req. 30 | A non-WP user agent should be able to access the content of a Web Publication. | xxx | qqq | 
+ | Req. 27 | A Web Publication should also be available offline. | service workers etc | yes | 
+ | Req. 28 | A user agent needs to know the information required to allow the user to access content offline or actively streaming, based on the size and nature of the content, and conditions imposed by the user. | xxx | yes | 
+ | Req. 29 | The user must have the possibility to personalize his or her reading experience. This may include, for example, controlling such features as font size, choice of fonts, background and foreground color, tone of audio, etc. | yes-ish | yes (reading system) | 
+ | Req. 30 | A non-WP user agent should be able to access the content of a Web Publication. | yes | no | 
  | Req. 31 | The distribution of a Packaged Web Publication should not affect its iterations. | xxx | qqq | 
  | Req. 32 | The distribution of Packaged Web Publications should respect the existing processes and expectations of professional publishing channels as well as ad-hoc methods of distribution (eg. email). | xxx | qqq | 
  | Req. 33 | There should be a way to indicate whether one or more Packaged Web Publication components contain (embedded) descriptive metadata. | xxx | qqq | 
 
 
-Req. 34	There should be a way to discover that one or more new components have been added to or deleted from a Web Publication. 
+| Req. 34 | There should be a way to discover that one or more new components have been added to or deleted from a Web Publication. | ? | no |
