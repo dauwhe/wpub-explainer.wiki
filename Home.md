@@ -33,9 +33,9 @@
  | Req. 26 | It should be possible to see the Web Publication in a “paginated” view. When a user agent renders a Web Publication in a paginated layout, it must lay out each document in the default reading order sequentially, with the last page of a resource being followed by the first page of the subsequent one. | the same hacks used in EPUB could conceivably be used in the web | yes | 
  | Req. 27 | A Web Publication should also be available offline. | service workers etc | yes | 
  | Req. 28 | A user agent needs to know the information required to allow the user to access content offline or actively streaming, based on the size and nature of the content, and conditions imposed by the user. | xxx | yes | 
- | Req. 29 | The user must have the possibility to personalize his or her reading experience. This may include, for example, controlling such features as font size, choice of fonts, background and foreground color, tone of audio, etc. | yes-ish | yes (reading system) | 
+ | Req. 29 | The user must have the possibility to personalize his or her reading experience. This may include, for example, controlling such features as font size, choice of fonts, background and foreground color, tone of audio, etc. | yes (browser, operating system) and more customization can be created with CSS/JS.  | yes (reading system) | 
  | Req. 30 | A non-WP user agent should be able to access the content of a Web Publication. | yes | no | 
- | Req. 31 | The distribution of a Packaged Web Publication should not affect its iterations. | xxx | qqq | 
- | Req. 32 | The distribution of Packaged Web Publications should respect the existing processes and expectations of professional publishing channels as well as ad-hoc methods of distribution (eg. email). | xxx | qqq | 
- | Req. 33 | There should be a way to indicate whether one or more Packaged Web Publication components contain (embedded) descriptive metadata. | xxx | qqq | 
-| Req. 34 | There should be a way to discover that one or more new components have been added to or deleted from a Web Publication. | ? | no |
+ | Req. 31 | The distribution of a Packaged Web Publication should not affect its iterations. | it's complicated | yes (you can distribute lots of copies of an EPUB, but perhaps can't trust that someone who modifies an EPUB actually changes the version identifier) | 
+ | Req. 32 | The distribution of Packaged Web Publications should respect the existing processes and expectations of professional publishing channels as well as ad-hoc methods of distribution (eg. email). | no | yes | 
+ | Req. 33 | There should be a way to indicate whether one or more Packaged Web Publication components contain (embedded) descriptive metadata. | I have no idea | no | 
+| Req. 34 | There should be a way to discover that one or more new components have been added to or deleted from a Web Publication. | it's complicated | no |
