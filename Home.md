@@ -1,4 +1,4 @@
-# Seedless Watermelon Coming To Grips With Fact It’ll Never Be Able To Have Kids
+# Does today's web or EPUB meet the requirements for web publications?
 
 
 
