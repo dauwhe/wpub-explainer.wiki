@@ -6,7 +6,7 @@
  |  Req. #  |  Requirement  |  Web  |  EPUB  | 
  |  ---  |  ---  |  ---  |  ---  | 
  | Req. 1 | Web Publications should be able to make use of all features offered by the Open Web Platform (OWP). | yes | no | 
- | Req. 2 | A Web Publication should conform to the requirements of all horizontal dependencies: accessibility, internationalization, device independence, security, and privacy. | yes | ? | 
+ | Req. 2 | A Web Publication should conform to the requirements of all horizontal dependencies: accessibility, internationalization, device independence, security, and privacy. | possible | possible (privacy/security becomes responsibility of reading system?) | 
  | Req. 3 | User agents may provide a method for escalating trust for a specific publication. | yes | no 
  | Req. 4 | A Web Publication, as a collection of resources, must be identified by either a single URL or a unique handle that can resolve to a single URL. | yes | no | 
  | Req. 5 | All constituent resources, and their contents, should be identified by either a URL or a unique handle that can resolve to a URL. | yes | no (there is a relative path to all resources) | 
