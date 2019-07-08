@@ -12,8 +12,8 @@
  | Req. 5 | All constituent resources, and their contents, should be identified by either a URL or a unique handle that can resolve to a URL. | yes | ? | 
  | Req. 6 | Web Publications should include technical metadata and descriptive metadata, including accessibility metadata, as well as any additional characteristics of the constituent resources. | yes | yes | 
  | Req. 7 | The information regarding the constituent resources of a Web Publication must be easily discovered and there should be a way to differentiate between essential and non-essential resources. | no | no | 
- | Req. 8 | There should be a means to indicate the author’s preferred navigation structure among the resources of a Web Publication, and User Agents should provide an accessible way of navigating the same. | xxx | yes | 
- | Req. 9 | A user agent should be able to reveal the navigable structure of a Web Publication as a table of contents that is accessible to users, including those with disabilities. | xxx | qqq | 
+ | Req. 8 | There should be a means to indicate the author’s preferred navigation structure among the resources of a Web Publication, and User Agents should provide an accessible way of navigating the same. | providing navigation is a responsibility of the content | yes | 
+ | Req. 9 | A user agent should be able to reveal the navigable structure of a Web Publication as a table of contents that is accessible to users, including those with disabilities. | providing navigation is a responsibility of the content | yes | 
  | Req. 10 | For content that requires a player interface for time-based media, the Web Publication should provide the User Agent a way to navigate to a specific position in the content. | fragment ID | qqq | 
  | Req. 11 | Authors of a Web Publication should be able to provide the user agent with information to access random parts of the publication. | xxx | qqq | 
  | Req. 12 | If there is a physical book version of the Web Publication, the user must have the ability to quickly browse to a corresponding pointer as identified in the physical book. | xxx | yes | 
